@@ -5,7 +5,7 @@ class Nanoapp < Formula
   homepage "https://github.com/kodai2199/nanoapp"
   url "https://github.com/kodai2199/nanoapp/releases/download/v0.2.0/NanoApp-0.2.0-macos-arm64-brew.zip"
   version "0.2.0"
-  sha256 "64d567242689de53fecad2577ad0422f0f9748796b145aac3bc149446bbe57ef"
+  sha256 "cfed759f25c58d7bcd06a57f799ce7c4a7fa5fcd318f9bc12cd7af9cc4e44421"
   license "GPL-3.0-or-later"
 
   # The zip carries its own Python, Qt and plugin environments; only Apple silicon is built.
