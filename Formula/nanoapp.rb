@@ -3,9 +3,9 @@
 class Nanoapp < Formula
   desc "Desktop app for lab work: instruments, experiments and analyses as plugins"
   homepage "https://github.com/kodai2199/nanoapp"
-  url "https://github.com/kodai2199/nanoapp/releases/download/v0.1.0/NanoApp-0.1.0-macos-arm64-brew.zip"
-  version "0.1.0"
-  sha256 "8efd20a44ee044d466b6913ed04d6e9556fbb9de8871190d08c8d87c32f358b3"
+  url "https://github.com/kodai2199/nanoapp/releases/download/v0.2.0/NanoApp-0.2.0-macos-arm64-brew.zip"
+  version "0.2.0"
+  sha256 "64d567242689de53fecad2577ad0422f0f9748796b145aac3bc149446bbe57ef"
   license "GPL-3.0-or-later"
 
   # The zip carries its own Python, Qt and plugin environments; only Apple silicon is built.
