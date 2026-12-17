@@ -3,9 +3,9 @@
 class Nanoapp < Formula
   desc "Desktop app for lab work: instruments, experiments and analyses as plugins"
   homepage "https://github.com/kodai2199/nanoapp"
-  url "https://github.com/kodai2199/nanoapp/releases/download/v0.2.0/NanoApp-0.2.0-macos-arm64-brew.zip"
-  version "0.2.0"
-  sha256 "cfed759f25c58d7bcd06a57f799ce7c4a7fa5fcd318f9bc12cd7af9cc4e44421"
+  url "https://github.com/kodai2199/nanoapp/releases/download/v0.3.1/NanoApp-0.3.1-macos-arm64.zip"
+  version "0.3.1"
+  sha256 "072205095e1a1e41384b014535491b945e7bddc22320d4492b42f93e3ddbb2eb"
   license "GPL-3.0-or-later"
 
   # The zip carries its own Python, Qt and plugin environments; only Apple silicon is built.
@@ -14,6 +14,9 @@ class Nanoapp < Formula
 
   def install
     libexec.install Dir["*"]
+    # The release has one zip per system, saying "zip"; this formula says who updates it.
+    (libexec/"install.toml").unlink
+    (libexec/"install.toml").write "kind = \"brew\"\n"
     # The launcher finds its own folder through symlinks.
     bin.install_symlink libexec/"NanoApp.command" => "nanoapp"
   end
